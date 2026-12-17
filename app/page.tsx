@@ -741,6 +741,7 @@ export default function Home() {
                 <h3 id="recruiterExperience">Experience</h3>
                 <ol className="recruiter-experience">
                   <li><strong>Software Engineering Apprentice</strong><span>ERA Academy · Aug 2026 – present</span></li>
+                  <li><strong>Software Engineering Intern</strong><span>ERA Solutions · 2025 – Aug 2026</span></li>
                   <li><strong>Full-Stack Developer</strong><span>Independent client work · 2025 – present</span></li>
                   <li><strong>U.S. Air Force</strong><span>Feb 2022 – Aug 2025</span></li>
                 </ol>
