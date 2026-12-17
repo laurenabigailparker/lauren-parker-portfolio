@@ -590,6 +590,36 @@ export default function Home() {
             </div>
           </div>
         </section>
+        <section id="reviews" className="section wrap client-feedback" aria-labelledby="reviewsTitle">
+          <div className="feedback-heading">
+            <p className="eyebrow">CLIENT FEEDBACK</p>
+            <h2 id="reviewsTitle">Built on trust<span>.</span></h2>
+          </div>
+          <article className="testimonial">
+            <figure className="testimonial-excerpt">
+              <span className="testimonial-quote-mark" aria-hidden="true">“</span>
+              <blockquote>
+                <p>Over the past couple of months, you helped turn that vision into a website that is organized, easy to navigate, and built to grow. More importantly, you built a dashboard that allows me to manage the site moving forward.</p>
+              </blockquote>
+              <figcaption className="testimonial-credit">
+                <span className="testimonial-initials" aria-hidden="true">TJ</span>
+                <div><strong>TJ</strong><span>Warrior Dad Stories</span></div>
+                <a href="#case-warrior" className="testimonial-project">View project</a>
+              </figcaption>
+            </figure>
+            <details className="testimonial-full">
+              <summary><span>Read the full testimonial</span><span className="case-chevron" aria-hidden="true" /></summary>
+              <blockquote>
+                <p>I wanted to take a minute to thank you for everything you have done throughout this project.</p>
+                <p>When we started, I had a vision for Warrior Dad Stories. Over the past couple of months, you helped turn that vision into a website that is organized, easy to navigate, and built to grow. More importantly, you built a dashboard that allows me to manage the site moving forward. That was one of my biggest goals from the beginning.</p>
+                <p>Thank you for your patience, your ideas, and your willingness to work through every revision along the way. You kept me focused on building the architecture first, knowing the content would continue to grow over time.</p>
+                <p>I appreciate how responsive you were throughout the project and how you always looked for solutions instead of obstacles. It made this project enjoyable.</p>
+                <p>I'm proud of what we built together, and I appreciate everything you did to help bring Warrior Dad Stories to life.</p>
+                <p>Thank you again.</p>
+              </blockquote>
+            </details>
+          </article>
+        </section>
         <section id="contact" className="contact wrap">
           <div>
             <p className="eyebrow">LET'S BUILD SOMETHING</p>
