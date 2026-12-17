@@ -1,37 +1,30 @@
-import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
 export const metadata: Metadata = {
-  title: "Lauren Parker | Full Stack Developer",
-  description:
-    "Full Stack Developer building modern websites, applications, and client-focused digital experiences.",
+  title: "Lauren Parker | Full-Stack Software Developer",
+  description: "Production LMS engineering, full-stack SaaS applications, and interactive technical case studies by Lauren Parker.",
+  openGraph: {
+    title: "Lauren Parker | Full-Stack Software Developer",
+    description: "Explore production software contributions, full-stack products, and interactive engineering demonstrations.",
+    type: "website",
+  },
+  twitter: {
+    card: "summary",
+    title: "Lauren Parker | Full-Stack Software Developer",
+  },
   icons: {
-    icon: "/favicon.png",
-    shortcut: "/favicon.png",
-    apple: "/favicon.png",
+    icon: "/portfolio/favicon.png",
+    apple: "/portfolio/favicon.png",
   },
 };
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+
+export const viewport: Viewport = { themeColor: "#181418" };
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body className={`${geistSans.variable} ${geistMono.variable}`}>
-        {children}
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
