@@ -525,22 +525,74 @@ export default function Home() {
               <p>Before software, I administered enterprise medical logistics systems and supported 52 clinics and 29 geographically separated units, maintaining accountability in high-trust environments.</p>
               <a href="https://github.com/laurenabigailparker" target="_blank" rel="noopener noreferrer" className="secondary">View my GitHub</a>
             </article>
-            <div className="timeline">
-              <div>
-                <span>AUG 2026 — PRESENT</span>
-                <h4>Software Engineering Apprentice</h4>
-                <p>ERA Academy · Production LMS, interactive activities, testing and code review.</p>
-              </div>
-              <div>
-                <span>2025 — PRESENT</span>
-                <h4>Independent Full-Stack Developer</h4>
-                <p>Client products, web applications, integrations and deployment.</p>
-              </div>
-              <div>
-                <span>FEB 2022 — AUG 2025</span>
-                <h4>U.S. Air Force</h4>
-                <p>Medical Logistics Specialist and enterprise system administrator.</p>
-              </div>
+            <div className="timeline" aria-label="Career timeline">
+              <details className="timeline-entry">
+                <summary>
+                  <span className="timeline-date">AUG 2026 — PRESENT</span>
+                  <span className="timeline-role">Software Engineering Apprentice</span>
+                  <span className="timeline-company">ERA Academy</span>
+                  <span className="timeline-chevron" aria-hidden="true" />
+                </summary>
+                <div className="timeline-achievements">
+                  <ul>
+                    <li>Contribute features and fixes to a production LMS using Next.js, React, TypeScript, Prisma, MySQL and REST APIs.</li>
+                    <li>Led frontend implementation for Student Showcase: public cohort and student pages, project workflows, uploads, previews and responsive carousels.</li>
+                    <li>Collaborated on consent-aware visibility, moderation and role-based authorization; tested data integrity and diagnosed administrative filtering issues.</li>
+                    <li>Develop interactive learning activities, including Java lesson experiences, and support accessibility improvements and responsive layouts.</li>
+                    <li>Participate in Git-based collaboration, pull requests, automated testing, code review and Agile delivery.</li>
+                  </ul>
+                </div>
+              </details>
+              <details className="timeline-entry">
+                <summary>
+                  <span className="timeline-date">2025 — AUG 2026</span>
+                  <span className="timeline-role">Software Engineering Intern</span>
+                  <span className="timeline-company">ERA Solutions</span>
+                  <span className="timeline-chevron" aria-hidden="true" />
+                </summary>
+                <div className="timeline-achievements">
+                  <ul>
+                    <li>Developed React and JavaScript features, responsive components and API integrations in a structured full-stack internship.</li>
+                    <li>Collaborated on Vetess, a veteran-focused workforce-resource application, contributing to frontend components, responsive UI, and application workflows.</li>
+                    <li>Worked with Next.js, Supabase, SQL and GitHub to strengthen frontend and backend development skills.</li>
+                    <li>Practiced sprint planning, pull requests, feature testing, debugging, defect analysis and project demonstrations.</li>
+                    <li>Progressed from the internship into the software engineering apprenticeship in August 2026.</li>
+                  </ul>
+                </div>
+              </details>
+              <details className="timeline-entry">
+                <summary>
+                  <span className="timeline-date">2025 — PRESENT</span>
+                  <span className="timeline-role">Independent Full-Stack Developer</span>
+                  <span className="timeline-company">Client projects</span>
+                  <span className="timeline-chevron" aria-hidden="true" />
+                </summary>
+                <div className="timeline-achievements">
+                  <ul>
+                    <li>Designed and developed responsive client websites and independently built full-stack applications.</li>
+                    <li>Created database-backed CRM and invoicing dashboards with authentication, API integrations and analytics.</li>
+                    <li>Built Warrior Dad Stories, a CMS-driven media and commerce platform with administrative publishing and management workflows.</li>
+                    <li>Translate client requirements into scoped features, test releases and manage deployment and revisions.</li>
+                  </ul>
+                </div>
+              </details>
+              <details className="timeline-entry">
+                <summary>
+                  <span className="timeline-date">FEB 2022 — AUG 2025</span>
+                  <span className="timeline-role">U.S. Air Force</span>
+                  <span className="timeline-company">Medical Logistics Specialist · Enterprise systems administrator</span>
+                  <span className="timeline-chevron" aria-hidden="true" />
+                </summary>
+                <div className="timeline-achievements">
+                  <ul>
+                    <li>Recognized as the top female physical training performer in basic training.</li>
+                    <li>Served as a Senior Airman (E-4) in medical logistics and administered enterprise logistics systems.</li>
+                    <li>Managed accountability for a $112M medical materiel program supporting 52 clinics and 29 geographically separated units.</li>
+                    <li>Supported approximately 4,300 personnel across mission-critical medical logistics operations.</li>
+                    <li>Coordinated distribution of 695,000 medical items valued at $12.5M and reconciled inventory discrepancies.</li>
+                  </ul>
+                </div>
+              </details>
             </div>
           </div>
           <div className="credentials-panel">
