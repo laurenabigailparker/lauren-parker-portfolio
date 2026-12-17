@@ -628,63 +628,60 @@ export default function Home() {
         <span>Built with intention. © 2026 Lauren Parker</span>
         <a href="#home">Back to top</a>
       </footer>
-      <dialog id="recruiterDialog" aria-labelledby="recruiterTitle">
-        <div className="dialog-inner recruiter-inner">
-          <button className="close" id="closeRecruiter" aria-label="Close recruiter snapshot">×</button>
-          <p className="eyebrow">RECRUITER SNAPSHOT</p>
-          <h2 id="recruiterTitle">Lauren Parker</h2>
-          <p>Full-stack software developer · U.S. Air Force veteran · Albuquerque, NM</p>
-          <div className="recruiter-stat-grid">
-            <div>
-              <strong>2 years</strong>
-              <span>Hands-on development</span>
+      <dialog id="recruiterDialog" aria-labelledby="recruiterTitle" className="recruiter-palette">
+        <div className="recruiter-inner">
+          <header className="recruiter-header">
+            <Image className="recruiter-portrait" src="/portfolio/portrait.jpg" alt="Lauren Parker" width={1122} height={1402} />
+            <div className="recruiter-identity">
+              <p className="eyebrow">RECRUITER SNAPSHOT</p>
+              <h2 id="recruiterTitle">Lauren Parker</h2>
+              <p className="recruiter-subtitle">Full-stack software developer</p>
+              <p className="recruiter-location">U.S. Air Force veteran · Albuquerque, NM</p>
             </div>
-            <div>
-              <strong>12 projects</strong>
-              <span>Portfolio evidence</span>
+            <button type="button" className="command-close recruiter-close" id="closeRecruiter" aria-label="Close recruiter snapshot">×</button>
+          </header>
+          <div className="recruiter-body">
+            <div className="recruiter-stat-grid">
+              <div><strong>2 years</strong><span>Hands-on development</span></div>
+              <div><strong>12 projects</strong><span>Portfolio projects</span></div>
+              <div><strong>Secret clearance</strong><span>Active as of Dec 2026</span></div>
             </div>
-            <div>
-              <strong>Secret clearance</strong>
-              <span>Active as of Dec 2026</span>
+            <div className="recruiter-overview">
+              <section aria-labelledby="recruiterSkills">
+                <h3 id="recruiterSkills">Technical skills</h3>
+                <div className="tags recruiter-tags">
+                  <span>React</span><span>Next.js</span><span>TypeScript</span>
+                  <span>Node.js</span><span>SQL</span><span>Prisma</span>
+                  <span>Supabase</span><span>REST APIs</span><span>RBAC</span><span>Testing</span>
+                </div>
+              </section>
+              <section aria-labelledby="recruiterExperience">
+                <h3 id="recruiterExperience">Experience</h3>
+                <ol className="recruiter-experience">
+                  <li><strong>Software Engineering Apprentice</strong><span>ERA Academy · Aug 2026 – present</span></li>
+                  <li><strong>Full-Stack Developer</strong><span>Independent client work · 2025 – present</span></li>
+                  <li><strong>U.S. Air Force</strong><span>Feb 2022 – Aug 2025</span></li>
+                </ol>
+              </section>
             </div>
+            <section aria-labelledby="recruiterWork">
+              <h3 id="recruiterWork">Selected technical evidence</h3>
+              <div className="recruiter-projects">
+                <button type="button" data-recruiter-case="showcase"><strong>Student Showcase</strong><span>Production LMS</span><i aria-hidden="true">↗</i></button>
+                <button type="button" data-recruiter-case="invoice"><strong>InvoiceFlow</strong><span>Full-stack SaaS</span><i aria-hidden="true">↗</i></button>
+                <button type="button" data-recruiter-case="clientflow"><strong>ClientFlow CRM</strong><span>Database-backed CRM</span><i aria-hidden="true">↗</i></button>
+                <button type="button" data-recruiter-case="warrior"><strong>Warrior Dad Stories</strong><span>CMS + commerce</span><i aria-hidden="true">↗</i></button>
+              </div>
+            </section>
           </div>
-          <h3>Core technical skills</h3>
-          <div className="tags recruiter-tags">
-            <span>React</span>
-            <span>Next.js</span>
-            <span>TypeScript</span>
-            <span>Node.js</span>
-            <span>SQL</span>
-            <span>Prisma</span>
-            <span>Supabase</span>
-            <span>REST APIs</span>
-            <span>RBAC</span>
-            <span>Testing</span>
-          </div>
-          <h3>Experience</h3>
-          <p>
-            <strong>ERA Academy</strong>
-            {" · Software Engineering Apprentice · Aug 2026 – present"}
-            <br />
-            <strong>Independent client work</strong>
-            {" · Full-Stack Developer · 2025 – present"}
-            <br />
-            <strong>U.S. Air Force</strong>
-            {" · Feb 2022 – Aug 2025"}
-          </p>
-          <h3>Selected technical evidence</h3>
-          <div className="recruiter-projects">
-            <button type="button" data-recruiter-case="showcase">Production LMS · Student Showcase</button>
-            <button type="button" data-recruiter-case="invoice">Full-stack SaaS · InvoiceFlow</button>
-            <button type="button" data-recruiter-case="clientflow">Database-backed CRM · ClientFlow</button>
-            <button type="button" data-recruiter-case="warrior">CMS + commerce · Warrior Dad Stories</button>
-          </div>
-          <div className="recruiter-actions">
+          <footer className="recruiter-actions">
             <a className="primary" href="/portfolio/Lauren_Parker_Resume.pdf" download="Lauren_Parker_Resume.pdf">Download résumé (PDF)</a>
-            <a className="secondary" href="https://linkedin.com/in/lauren-parker-9a7a10381" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            <a className="secondary" href="https://github.com/laurenabigailparker" target="_blank" rel="noopener noreferrer">GitHub</a>
-            <a className="secondary" href="mailto:laurenabigailparker@gmail.com">Email</a>
-          </div>
+            <div className="recruiter-socials">
+              <a className="secondary" href="https://linkedin.com/in/lauren-parker-9a7a10381" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a className="secondary" href="https://github.com/laurenabigailparker" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a className="secondary" href="mailto:laurenabigailparker@gmail.com">Email</a>
+            </div>
+          </footer>
         </div>
       </dialog>
       <dialog id="commandDialog" aria-labelledby="commandTitle" className="command-palette">
