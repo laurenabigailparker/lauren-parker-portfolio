@@ -2479,156 +2479,11 @@ dialog::backdrop {
   }
 }
 
-/* Project screenshot previews */
-
-.preview-trigger {
-  position: relative;
+/* Project artwork is displayed directly on each card. */
+.project-visual.photo {
   display: block;
   width: 100%;
   padding: 0;
-  text-align: left;
-  cursor: zoom-in;
-  border: 0;
-  overflow: hidden;
-}
-
-.preview-trigger:focus-visible {
-  outline: 2px solid #ad6c89;
-  outline-offset: -4px;
-}
-
-.preview-trigger img {
-  transition: transform .35s cubic-bezier(.2,.7,.2,1),filter .35s ease;
-}
-
-.preview-trigger:hover img {
-  transform: scale(1.035);
-  filter: brightness(1.05);
-}
-
-.preview-caption {
-  position: absolute;
-  right: 13px;
-  bottom: 13px;
-  background: #211c23e8;
-  color: #fff6f3;
-  border: 1px solid #ad8497;
-  border-radius: 5px;
-  padding: 9px 12px;
-  font-size: 12px;
-  font-weight: 600;
-  box-shadow: 0 4px 12px #0004;
-  z-index: 2;
-}
-
-.preview-trigger.lms {
-  display: grid;
-  place-items: center;
-}
-
-.website-preview {
-  width: min(1080px,calc(100vw - 30px));
-  max-width: none;
-}
-
-.preview-inner {
-  padding: 25px;
-}
-
-.preview-inner h2 {
-  font-size: clamp(25px,5vw,42px);
-  margin: 7px 30px 9px 0;
-}
-
-.preview-inner>p:not(.eyebrow) {
-  font-size: 14px;
-  margin-bottom: 16px;
-}
-
-.preview-stage {
-  max-height: 61vh;
-  overflow: auto;
-  background: #171419;
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  overscroll-behavior: contain;
-}
-
-.preview-stage img {
-  display: block;
-  width: 100%;
-  height: auto;
-  max-width: none;
-  margin: auto;
-  background: #171419;
-  animation: previewReveal .3s cubic-bezier(.2,.8,.2,1) both;
-}
-
-.preview-stage.zoomed img {
-  width: 160%;
-  max-width: none;
-  cursor: zoom-out;
-}
-
-.preview-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 16px;
-}
-
-.website-preview[open] {
-  animation: previewDialog .27s cubic-bezier(.2,.8,.2,1) both;
-}
-
-@keyframes previewReveal {
-  from {
-    opacity: .4;
-    transform: scale(.97);
-  }
-  to {
-    opacity: 1;
-    transform: scale(1);
-  }
-}
-
-@keyframes previewDialog {
-  from {
-    opacity: 0;
-    transform: translateY(14px) scale(.97);
-  }
-  to {
-    opacity: 1;
-    transform: none;
-  }
-}
-
-.preview-actions [hidden] {
-  display: none!important;
-}
-
-@media(max-width:620px) {
-  .preview-inner {
-    padding: 18px;
-  }
-  .preview-caption {
-    font-size: 11px;
-    right: 9px;
-    bottom: 9px;
-    padding: 7px 9px;
-  }
-  .preview-stage {
-    max-height: 55vh;
-  }
-}
-
-@media(prefers-reduced-motion:reduce) {
-  .preview-stage img,.website-preview[open] {
-    animation: none!important;
-  }
-  .preview-trigger img {
-    transition: none;
-  }
 }
 
 /* Expand each project case study in place. */
@@ -2743,4 +2598,31 @@ dialog::backdrop {
 @media (prefers-reduced-motion: reduce) {
   .case-study[open] .case-content { animation: none; }
   .case-study .case-chevron { transition: none; }
+}
+
+/* Keep case-study actions legible on the light project cards. */
+#work .case-links .secondary {
+  color: #493442;
+  border-color: #987586;
+  background: #fffaf7;
+}
+
+#work .case-links .secondary:hover,
+#work .case-links .secondary:focus-visible {
+  color: #372634;
+  background: #f0e3ea;
+  border-color: #80506a;
+}
+
+#work .case-links .primary {
+  color: #fffaf7;
+  background: #80506a;
+  border-color: #80506a;
+}
+
+#work .case-links .primary:hover,
+#work .case-links .primary:focus-visible {
+  color: #fffaf7;
+  background: #623b50;
+  border-color: #623b50;
 }

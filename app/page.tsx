@@ -136,7 +136,7 @@ export default function Home() {
                   <span>RBAC</span>
                 </div>
               </div>
-              <button className="project-visual lms preview-trigger" type="button" data-preview="showcase" aria-label="Read Student Showcase illustrative case study">
+              <div className="project-visual lms">
                 <div className="window">
                   <div className="window-top">
                     <span className="dots">● ● ●</span>
@@ -177,14 +177,13 @@ export default function Home() {
                   </div>
                 </div>
                 <span className="mock-note">Illustrative interface</span>
-              </button>
+              </div>
               <ProjectCaseStudy project="showcase" />
             </article>
             <article className="project" data-type="engineering">
-              <button className="project-visual photo project-screen preview-trigger" type="button" data-preview="warrior" aria-label="Preview Warrior Dad Stories">
+              <div className="project-visual photo project-screen">
                 <Image src="/portfolio/warrior-dad-stories.jpg" alt="Warrior Dad Stories project screenshot" loading="lazy" decoding="async" width={1100} height={538} />
-                <span className="preview-caption">View website preview</span>
-              </button>
+              </div>
               <div className="project-copy">
                 <div className="project-label">MEDIA + COMMERCE</div>
                 <h3>Warrior Dad Stories</h3>
@@ -198,10 +197,9 @@ export default function Home() {
               <ProjectCaseStudy project="warrior" />
             </article>
             <article className="project" data-type="engineering">
-              <button className="project-visual photo project-screen preview-trigger" type="button" data-preview="invoice" aria-label="Preview InvoiceFlow">
+              <div className="project-visual photo project-screen">
                 <Image src="/portfolio/invoiceflow.jpg" alt="InvoiceFlow project screenshot" loading="lazy" decoding="async" width={1200} height={585} />
-                <span className="preview-caption">View website preview</span>
-              </button>
+              </div>
               <div className="project-copy">
                 <div className="project-label">FULL-STACK SAAS · FINTECH</div>
                 <h3>InvoiceFlow</h3>
@@ -217,10 +215,9 @@ export default function Home() {
               <ProjectCaseStudy project="invoice" />
             </article>
             <article className="project" data-type="engineering">
-              <button className="project-visual photo project-screen preview-trigger" type="button" data-preview="clientflow" aria-label="Preview ClientFlow CRM">
+              <div className="project-visual photo project-screen">
                 <Image src="/portfolio/clientflow-crm.jpg" alt="ClientFlow CRM project screenshot" loading="lazy" decoding="async" width={1100} height={536} />
-                <span className="preview-caption">View website preview</span>
-              </button>
+              </div>
               <div className="project-copy">
                 <div className="project-label">FULL-STACK SAAS · CRM</div>
                 <h3>ClientFlow CRM</h3>
@@ -235,10 +232,9 @@ export default function Home() {
               <ProjectCaseStudy project="clientflow" />
             </article>
             <article className="project" data-type="engineering">
-              <button className="project-visual photo project-screen preview-trigger" type="button" data-preview="skycast" aria-label="Preview SkyCast">
+              <div className="project-visual photo project-screen">
                 <Image src="/portfolio/skycast.jpg" alt="SkyCast project screenshot" loading="lazy" decoding="async" width={1100} height={543} />
-                <span className="preview-caption">View website preview</span>
-              </button>
+              </div>
               <div className="project-copy">
                 <div className="project-label">FRONTEND · API APPLICATION</div>
                 <h3>SkyCast</h3>
@@ -252,10 +248,9 @@ export default function Home() {
               <ProjectCaseStudy project="skycast" />
             </article>
             <article className="project" data-type="engineering">
-              <button className="project-visual photo project-screen preview-trigger" type="button" data-preview="budget" aria-label="Preview Budget App">
+              <div className="project-visual photo project-screen">
                 <Image src="/portfolio/budget-app.jpg" alt="Budget App project screenshot" loading="lazy" decoding="async" width={1100} height={544} />
-                <span className="preview-caption">View website preview</span>
-              </button>
+              </div>
               <div className="project-copy">
                 <div className="project-label">PRODUCT · PERSONAL FINANCE</div>
                 <h3>Budget App</h3>
@@ -269,10 +264,9 @@ export default function Home() {
               <ProjectCaseStudy project="budget" />
             </article>
             <article className="project" data-type="client">
-              <button className="project-visual photo preview-trigger" type="button" data-preview="pmp" aria-label="Preview PMP Inc">
+              <div className="project-visual photo">
                 <Image src="/portfolio/pmp-inc.jpg" alt="PMP Inc website preview" loading="lazy" width={1024} height={1024} decoding="async" />
-                <span className="preview-caption">View website preview</span>
-              </button>
+              </div>
               <div className="project-copy">
                 <div className="project-label">CLIENT · PROFESSIONAL SERVICES</div>
                 <h3>PMP Inc</h3>
@@ -286,10 +280,9 @@ export default function Home() {
               <ProjectCaseStudy project="pmp" />
             </article>
             <article className="project" data-type="client">
-              <button className="project-visual photo preview-trigger" type="button" data-preview="gateway" aria-label="Preview Gateway Rock Design">
+              <div className="project-visual photo">
                 <Image src="/portfolio/gateway-rock-design.jpg" alt="Gateway Rock Design website preview" loading="lazy" width={1024} height={1024} decoding="async" />
-                <span className="preview-caption">View website preview</span>
-              </button>
+              </div>
               <div className="project-copy">
                 <div className="project-label">CLIENT · INTERIOR DESIGN</div>
                 <h3>Gateway Rock Design</h3>
@@ -302,10 +295,9 @@ export default function Home() {
               <ProjectCaseStudy project="gateway" />
             </article>
             <article className="project" data-type="client">
-              <button className="project-visual photo project-screen preview-trigger" type="button" data-preview="golden" aria-label="Preview Golden Life Adult Care">
+              <div className="project-visual photo project-screen">
                 <Image src="/portfolio/golden-life-adult-care.jpg" alt="Golden Life Adult Care project screenshot" loading="lazy" decoding="async" width={1100} height={533} />
-                <span className="preview-caption">View website preview</span>
-              </button>
+              </div>
               <div className="project-copy">
                 <div className="project-label">CLIENT · HEALTHCARE</div>
                 <h3>Golden Life Adult Care</h3>
@@ -319,10 +311,9 @@ export default function Home() {
               <ProjectCaseStudy project="golden" />
             </article>
             <article className="project" data-type="client">
-              <button className="project-visual photo project-screen preview-trigger" type="button" data-preview="towing" aria-label="Preview Mag's Towing">
+              <div className="project-visual photo project-screen">
                 <Image src="/portfolio/mags-towing.jpg" alt="Mag's Towing project screenshot" loading="lazy" decoding="async" width={1100} height={551} />
-                <span className="preview-caption">View website preview</span>
-              </button>
+              </div>
               <div className="project-copy">
                 <div className="project-label">CLIENT · LOCAL SERVICES</div>
                 <h3>Mag's Towing</h3>
@@ -336,10 +327,9 @@ export default function Home() {
               <ProjectCaseStudy project="towing" />
             </article>
             <article className="project" data-type="client">
-              <button className="project-visual photo project-screen preview-trigger" type="button" data-preview="wildlife" aria-label="Preview Native Wildlife Solutions">
+              <div className="project-visual photo project-screen">
                 <Image src="/portfolio/native-wildlife-solutions.jpg" alt="Native Wildlife Solutions project screenshot" loading="lazy" decoding="async" width={1100} height={545} />
-                <span className="preview-caption">View website preview</span>
-              </button>
+              </div>
               <div className="project-copy">
                 <div className="project-label">CLIENT · LOCAL SERVICES</div>
                 <h3>Native Wildlife Solutions</h3>
@@ -353,10 +343,9 @@ export default function Home() {
               <ProjectCaseStudy project="wildlife" />
             </article>
             <article className="project" data-type="client">
-              <button className="project-visual photo project-screen preview-trigger" type="button" data-preview="sully" aria-label="Preview Sully's Rodent Removal">
+              <div className="project-visual photo project-screen">
                 <Image src="/portfolio/sullys-rodent-removal.jpg" alt="Sully's Rodent Removal project screenshot" loading="lazy" decoding="async" width={1100} height={543} />
-                <span className="preview-caption">View website preview</span>
-              </button>
+              </div>
               <div className="project-copy">
                 <div className="project-label">CLIENT · LOCAL SERVICES</div>
                 <h3>Sully's Rodent Removal</h3>
@@ -705,22 +694,6 @@ export default function Home() {
           <input id="commandSearch" placeholder="Find a section or project..." aria-label="Search portfolio navigation" />
           <div id="commandItems"></div>
           <small>Escape to close</small>
-        </div>
-      </dialog>
-      <dialog id="websitePreview" className="website-preview" aria-labelledby="previewTitle">
-        <div className="dialog-inner preview-inner">
-          <button type="button" className="close" id="closePreview" aria-label="Close website preview">×</button>
-          <p className="eyebrow">PROJECT PREVIEW</p>
-          <h2 id="previewTitle">Project preview</h2>
-          <p id="previewDescription">Screenshot of the existing project.</p>
-          <div className="preview-stage" id="previewStage">
-            <div id="previewImageContainer"></div>
-          </div>
-          <div className="preview-actions">
-            <button type="button" className="secondary" id="previewZoom" aria-pressed="false">Zoom screenshot</button>
-            <a className="primary" id="previewLive" target="_blank" rel="noopener noreferrer" hidden>Open live website</a>
-            <button type="button" className="secondary" id="previewCase">Read case study</button>
-          </div>
         </div>
       </dialog>
       <PortfolioInteractions />
