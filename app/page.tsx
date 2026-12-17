@@ -1,5 +1,6 @@
 import Image from "next/image";
 import PortfolioInteractions from "../components/PortfolioInteractions";
+import ProjectCaseStudy from "../components/ProjectCaseStudy";
 
 const profileSchema = {
   "@context": "https://schema.org",
@@ -134,10 +135,6 @@ export default function Home() {
                   <span>Prisma</span>
                   <span>RBAC</span>
                 </div>
-                <button className="case" data-project="showcase">
-                  {"Read case study "}
-                  <span>+</span>
-                </button>
               </div>
               <button className="project-visual lms preview-trigger" type="button" data-preview="showcase" aria-label="Read Student Showcase illustrative case study">
                 <div className="window">
@@ -181,6 +178,7 @@ export default function Home() {
                 </div>
                 <span className="mock-note">Illustrative interface</span>
               </button>
+              <ProjectCaseStudy project="showcase" />
             </article>
             <article className="project" data-type="engineering">
               <button className="project-visual photo project-screen preview-trigger" type="button" data-preview="warrior" aria-label="Preview Warrior Dad Stories">
@@ -196,11 +194,8 @@ export default function Home() {
                   <span>Supabase</span>
                   <span>Stripe</span>
                 </div>
-                <button className="case" data-project="warrior">
-                  {"Read case study "}
-                  <span>+</span>
-                </button>
               </div>
+              <ProjectCaseStudy project="warrior" />
             </article>
             <article className="project" data-type="engineering">
               <button className="project-visual photo project-screen preview-trigger" type="button" data-preview="invoice" aria-label="Preview InvoiceFlow">
@@ -218,11 +213,8 @@ export default function Home() {
                   <span>MongoDB</span>
                   <span>JWT</span>
                 </div>
-                <button className="case" data-project="invoice">
-                  {"Read case study "}
-                  <span>+</span>
-                </button>
               </div>
+              <ProjectCaseStudy project="invoice" />
             </article>
             <article className="project" data-type="engineering">
               <button className="project-visual photo project-screen preview-trigger" type="button" data-preview="clientflow" aria-label="Preview ClientFlow CRM">
@@ -239,11 +231,8 @@ export default function Home() {
                   <span>PostgreSQL</span>
                   <span>Recharts</span>
                 </div>
-                <button className="case" data-project="clientflow">
-                  {"Read case study "}
-                  <span>+</span>
-                </button>
               </div>
+              <ProjectCaseStudy project="clientflow" />
             </article>
             <article className="project" data-type="engineering">
               <button className="project-visual photo project-screen preview-trigger" type="button" data-preview="skycast" aria-label="Preview SkyCast">
@@ -259,11 +248,8 @@ export default function Home() {
                   <span>TypeScript</span>
                   <span>REST API</span>
                 </div>
-                <button className="case" data-project="skycast">
-                  {"Read case study "}
-                  <span>+</span>
-                </button>
               </div>
+              <ProjectCaseStudy project="skycast" />
             </article>
             <article className="project" data-type="engineering">
               <button className="project-visual photo project-screen preview-trigger" type="button" data-preview="budget" aria-label="Preview Budget App">
@@ -279,11 +265,8 @@ export default function Home() {
                   <span>JavaScript</span>
                   <span>State Management</span>
                 </div>
-                <button className="case" data-project="budget">
-                  {"Read case study "}
-                  <span>+</span>
-                </button>
               </div>
+              <ProjectCaseStudy project="budget" />
             </article>
             <article className="project" data-type="client">
               <button className="project-visual photo preview-trigger" type="button" data-preview="pmp" aria-label="Preview PMP Inc">
@@ -299,11 +282,8 @@ export default function Home() {
                   <span>Tailwind</span>
                   <span>Supabase</span>
                 </div>
-                <button className="case" data-project="pmp">
-                  {"Read case study "}
-                  <span>+</span>
-                </button>
               </div>
+              <ProjectCaseStudy project="pmp" />
             </article>
             <article className="project" data-type="client">
               <button className="project-visual photo preview-trigger" type="button" data-preview="gateway" aria-label="Preview Gateway Rock Design">
@@ -318,11 +298,8 @@ export default function Home() {
                   <span>Next.js</span>
                   <span>Tailwind CSS</span>
                 </div>
-                <button className="case" data-project="gateway">
-                  {"Read case study "}
-                  <span>+</span>
-                </button>
               </div>
+              <ProjectCaseStudy project="gateway" />
             </article>
             <article className="project" data-type="client">
               <button className="project-visual photo project-screen preview-trigger" type="button" data-preview="golden" aria-label="Preview Golden Life Adult Care">
@@ -338,11 +315,8 @@ export default function Home() {
                   <span>Tailwind CSS</span>
                   <span>Responsive UI</span>
                 </div>
-                <button className="case" data-project="golden">
-                  {"Read case study "}
-                  <span>+</span>
-                </button>
               </div>
+              <ProjectCaseStudy project="golden" />
             </article>
             <article className="project" data-type="client">
               <button className="project-visual photo project-screen preview-trigger" type="button" data-preview="towing" aria-label="Preview Mag's Towing">
@@ -358,11 +332,8 @@ export default function Home() {
                   <span>Tailwind CSS</span>
                   <span>Vercel</span>
                 </div>
-                <button className="case" data-project="towing">
-                  {"Read case study "}
-                  <span>+</span>
-                </button>
               </div>
+              <ProjectCaseStudy project="towing" />
             </article>
             <article className="project" data-type="client">
               <button className="project-visual photo project-screen preview-trigger" type="button" data-preview="wildlife" aria-label="Preview Native Wildlife Solutions">
@@ -378,11 +349,8 @@ export default function Home() {
                   <span>JavaScript</span>
                   <span>Tailwind CSS</span>
                 </div>
-                <button className="case" data-project="wildlife">
-                  {"Read case study "}
-                  <span>+</span>
-                </button>
               </div>
+              <ProjectCaseStudy project="wildlife" />
             </article>
             <article className="project" data-type="client">
               <button className="project-visual photo project-screen preview-trigger" type="button" data-preview="sully" aria-label="Preview Sully's Rodent Removal">
@@ -398,11 +366,8 @@ export default function Home() {
                   <span>Tailwind CSS</span>
                   <span>Responsive UI</span>
                 </div>
-                <button className="case" data-project="sully">
-                  {"Read case study "}
-                  <span>+</span>
-                </button>
               </div>
+              <ProjectCaseStudy project="sully" />
             </article>
           </div>
         </section>
@@ -731,12 +696,6 @@ export default function Home() {
             <a className="secondary" href="https://github.com/laurenabigailparker" target="_blank" rel="noopener noreferrer">GitHub</a>
             <a className="secondary" href="mailto:laurenabigailparker@gmail.com">Email</a>
           </div>
-        </div>
-      </dialog>
-      <dialog id="caseDialog" aria-label="Project case study">
-        <div className="dialog-inner">
-          <button className="close" id="closeCase" aria-label="Close case study">×</button>
-          <div id="caseBody"></div>
         </div>
       </dialog>
       <dialog id="commandDialog" aria-labelledby="commandTitle">

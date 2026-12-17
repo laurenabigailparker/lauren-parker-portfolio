@@ -2630,3 +2630,117 @@ dialog::backdrop {
     transition: none;
   }
 }
+
+/* Expand each project case study in place. */
+.project-grid:has(.case-study[open]) {
+  align-items: start;
+}
+
+.case-study {
+  grid-column: 1 / -1;
+  margin: 0 27px 23px;
+  min-width: 0;
+  scroll-margin-top: 100px;
+}
+
+.featured .case-study {
+  margin: 0 32px 26px;
+}
+
+.case-study > summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+.case-study > summary::-webkit-details-marker {
+  display: none;
+}
+
+.case-study > summary:focus-visible {
+  outline: 2px solid #98576f;
+  outline-offset: 5px;
+  border-radius: 3px;
+}
+
+.case-study .case-label {
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: 1.4;
+}
+
+.case-study .case-chevron {
+  width: 9px;
+  height: 9px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  color: #98576f;
+  transform: rotate(45deg);
+  transition: transform .2s ease;
+  margin-right: 4px;
+}
+
+.case-study[open] .case-chevron {
+  transform: rotate(225deg);
+}
+
+.case-content {
+  padding-top: 18px;
+  color: #493442;
+  font-size: 15px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.case-study[open] .case-content {
+  animation: case-reveal .24s ease-out;
+}
+
+.case-content h4 {
+  margin: 18px 0 5px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #372634;
+}
+
+.case-content p {
+  margin: 0 0 10px;
+}
+
+.case-content ul {
+  list-style: disc;
+  padding-left: 20px;
+  margin: 0 0 10px;
+}
+
+.case-content .case-intro {
+  font-weight: 600;
+}
+
+.case-content .detail-evidence {
+  border-color: #d8c8d1;
+  padding-top: 1px;
+}
+
+.case-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+@keyframes case-reveal {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 700px) {
+  .case-study, .featured .case-study {
+    margin: 0 23px 23px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .case-study[open] .case-content { animation: none; }
+  .case-study .case-chevron { transition: none; }
+}
