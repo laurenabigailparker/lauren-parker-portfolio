@@ -197,7 +197,7 @@ kbd {
   padding-bottom: 70px;
 }
 
-.overline,.eyebrow,.project-label,.visual-top,.visual-bottom,.timeline span {
+.overline,.eyebrow,.project-label,.visual-top,.visual-bottom,.timeline-date {
   font-family: var(--mono);
   font-size: 12px;
   letter-spacing: .085em;
@@ -944,27 +944,51 @@ canvas {
   padding-left: 27px;
 }
 
-.timeline>div {
-  padding: 0 0 20px;
+.timeline-entry {
   position: relative;
+  margin: 0 0 13px;
+  border: 1px solid #4e3b4c;
+  background: #211c23;
+  border-radius: 10px;
 }
-
-.timeline>div:before {
+.timeline-entry::before {
   content: "";
+  position: absolute;
   width: 9px;
   height: 9px;
-  background: var(--green);
+  background: var(--rose);
   border-radius: 50%;
-  position: absolute;
-  left: -32px;
-  top: 5px;
+  left: -33px;
+  top: 26px;
 }
-
-.timeline h4 {
-  font-size: 23px;
-  line-height: 1.2;
-  margin: 9px 0 7px;
-  letter-spacing: -.03em;
+.timeline-entry summary {
+  position: relative;
+  display: grid;
+  gap: 6px;
+  padding: 17px 43px 17px 17px;
+  list-style: none;
+  cursor: pointer;
+}
+.timeline-entry summary::-webkit-details-marker { display: none; }
+.timeline-entry summary:hover { background: #2e2430; border-radius: 9px; }
+.timeline-entry summary:focus-visible { outline-offset: 3px; border-radius: 9px; }
+.timeline-entry[open] { border-color: #a6758d; }
+.timeline-entry[open] summary { background: #302531; border-radius: 9px 9px 0 0; }
+.timeline-date { color: var(--rose); font-size: 11px; }
+.timeline-role { display: block; font-weight: 600; font-size: clamp(18px,2vw,22px); line-height: 1.27; letter-spacing: -.035em; color: var(--white); }
+.timeline-company { color: var(--muted); font-size: 13px; line-height: 1.5; }
+.timeline-chevron { position: absolute; width: 9px; height: 9px; top: 27px; right: 20px; border-bottom: 2px solid var(--rose); border-right: 2px solid var(--rose); transform: rotate(45deg); transition: transform .2s; }
+.timeline-entry[open] .timeline-chevron { transform: rotate(225deg); }
+.timeline-achievements { border-top: 1px solid #574354; padding: 16px 18px 17px; }
+.timeline-entry[open] .timeline-achievements { animation: case-reveal .24s ease-out; }
+.timeline-achievements ul { display: grid; gap: 11px; padding-left: 17px; margin: 0; list-style: disc; color: #e2d3dc; font-size: 14px; line-height: 1.6; }
+.timeline-achievements li::marker { color: var(--rose); }
+@media (max-width: 620px) {
+  .timeline { padding-left: 18px; }
+  .timeline-entry::before { left: -24px; }
+  .timeline-entry summary { padding: 14px 35px 14px 13px; }
+  .timeline-chevron { right: 14px; top: 23px; }
+  .timeline-achievements { padding: 14px; }
 }
 
 .stack {
