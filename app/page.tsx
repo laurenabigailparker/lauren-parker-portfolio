@@ -532,6 +532,11 @@ export default function Home() {
                 <p>ERA Academy · Production LMS, interactive activities, testing and code review.</p>
               </div>
               <div>
+                <span>2025 — AUG 2026</span>
+                <h4>Software Engineering Intern</h4>
+                <p>ERA Academy · Progressed into the software engineering apprenticeship in August 2026.</p>
+              </div>
+              <div>
                 <span>2025 — PRESENT</span>
                 <h4>Independent Full-Stack Developer</h4>
                 <p>Client products, web applications, integrations and deployment.</p>
