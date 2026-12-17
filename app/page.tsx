@@ -40,9 +40,9 @@ export default function Home() {
             <a href="#about">About</a>
             <a href="#contact">Contact</a>
           </nav>
-          <button id="command" className="command" aria-label="Open navigation menu">
+          <button id="command" className="command" aria-label="Open navigation menu" aria-haspopup="dialog">
             {"Explore "}
-            <kbd>⌘ K</kbd>
+            <kbd id="commandShortcut">⌘ K</kbd>
           </button>
         </div>
         <div className="progress" id="progress"></div>
@@ -687,13 +687,24 @@ export default function Home() {
           </div>
         </div>
       </dialog>
-      <dialog id="commandDialog" aria-labelledby="commandTitle">
-        <div className="dialog-inner command-inner">
-          <button className="close" id="closeCommand" aria-label="Close menu">×</button>
-          <h2 id="commandTitle">Explore portfolio</h2>
-          <input id="commandSearch" placeholder="Find a section or project..." aria-label="Search portfolio navigation" />
-          <div id="commandItems"></div>
-          <small>Escape to close</small>
+      <dialog id="commandDialog" aria-labelledby="commandTitle" className="command-palette">
+        <div className="command-inner">
+          <div className="command-header">
+            <h2 id="commandTitle">Explore portfolio</h2>
+            <button type="button" className="command-close" id="closeCommand" aria-label="Close menu">×</button>
+          </div>
+          <div className="command-search">
+            <span className="command-search-icon" aria-hidden="true" />
+            <input id="commandSearch" type="search" role="combobox" placeholder="Search sections or projects..."
+              autoComplete="off" aria-label="Search portfolio" aria-controls="commandItems" aria-expanded="false" aria-autocomplete="list" />
+          </div>
+          <div className="command-results" id="commandItems" role="listbox" aria-label="Portfolio destinations" />
+          <p className="command-empty" id="commandEmpty" role="status" hidden>No matching results.</p>
+          <div className="command-footer" aria-hidden="true">
+            <span><kbd>↑</kbd> <kbd>↓</kbd> Navigate</span>
+            <span><kbd>↵</kbd> Open</span>
+            <span className="command-escape"><kbd>Esc</kbd> Close</span>
+          </div>
         </div>
       </dialog>
       <PortfolioInteractions />
