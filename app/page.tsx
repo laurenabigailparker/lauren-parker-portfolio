@@ -525,11 +525,14 @@ export default function Home() {
           <div className="about-grid">
             <article className="bio">
               <h3>From mission-critical operations to software engineering.</h3>
-              <p>I'm a full-stack developer with experience in production LMS development, independently built client products, and interactive learning experiences. I work across frontend, API integration, relational data, testing, and delivery.</p>
-              <p>Before software, I administered enterprise medical logistics systems and supported 52 clinics and 29 geographically separated units, maintaining accountability in high-trust environments.</p>
+              <p>I'm a full-stack developer with 5+ years of software development experience, including production LMS development, independently built client products, and interactive learning experiences. I work across frontend, API integration, relational data, testing, and delivery.</p>
+              <p>During my military service, I administered enterprise medical logistics systems and supported 52 clinics and 29 geographically separated units, maintaining accountability in high-trust environments.</p>
               <a href="https://github.com/laurenabigailparker" target="_blank" rel="noopener noreferrer" className="secondary">View my GitHub</a>
             </article>
             <div className="timeline" aria-label="Career timeline">
+              <div className="mb-4">
+                <p className="timeline-role">5+ years of software development experience</p>
+              </div>
               <details className="timeline-entry">
                 <summary>
                   <span className="timeline-date">AUG 2026 — PRESENT</span>
