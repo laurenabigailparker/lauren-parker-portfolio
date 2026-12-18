@@ -89,8 +89,8 @@ export default function Home() {
         </section>
         <section className="cred wrap" aria-label="Experience highlights">
           <div>
-            <strong>2 yrs</strong>
-            <span>Hands-on development</span>
+            <strong>5+ years</strong>
+            <span>Software development experience</span>
           </div>
           <div>
             <strong>Production</strong>
@@ -728,7 +728,7 @@ export default function Home() {
           </header>
           <div className="recruiter-body">
             <div className="recruiter-stat-grid">
-              <div><strong>2 years</strong><span>Hands-on development</span></div>
+              <div><strong>5+ years</strong><span>Software development experience</span></div>
               <div><strong>12 projects</strong><span>Portfolio projects</span></div>
               <div><strong>Secret clearance</strong><span>Active as of Dec 2026</span></div>
             </div>
