@@ -23,7 +23,17 @@ export const viewport: Viewport = { themeColor: "#181418" };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: `(() => {
+          let theme;
+          try { theme = localStorage.getItem("portfolio-theme"); } catch {}
+          if (theme !== "light" && theme !== "dark") {
+            theme = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+          }
+          document.documentElement.dataset.theme = theme;
+        })();` }} />
+      </head>
       <body>{children}</body>
     </html>
   );

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import ThemeToggle from "../components/ThemeToggle";
 import PortfolioInteractions from "../components/PortfolioInteractions";
 import ProjectCaseStudy from "../components/ProjectCaseStudy";
 
@@ -40,10 +41,13 @@ export default function Home() {
             <a href="#about">About</a>
             <a href="#contact">Contact</a>
           </nav>
+          <div className="nav-actions">
+            <ThemeToggle />
           <button id="command" className="command" aria-label="Open navigation menu" aria-haspopup="dialog">
             {"Explore "}
             <kbd id="commandShortcut">⌘ K</kbd>
           </button>
+          </div>
         </div>
         <div className="progress" id="progress"></div>
       </header>
