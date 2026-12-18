@@ -3077,7 +3077,7 @@ dialog::backdrop {
 }
 [data-theme="light"] .header { background: #faf6f2eb; }
 [data-theme="light"] .hero { background: radial-gradient(ellipse at 85% 25%, #e8cbd533, transparent 60%); }
-[data-theme="light"] .hero-meta, [data-theme="light"] .footer { color: var(--muted); }
+[data-theme="light"] .lead, [data-theme="light"] .hero-meta, [data-theme="light"] .footer { color: var(--muted); }
 [data-theme="light"] .portrait-frame { border-color: #b495a4; background: #eee1e4; }
 [data-theme="light"] kbd { background: #efe2e7; color: #694557; }
 [data-theme="light"] .primary, [data-theme="light"] .role.active, [data-theme="light"] .arch-tab.active {
